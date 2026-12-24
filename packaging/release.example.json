@@ -1,0 +1,8 @@
+{
+  "site": "https://your-domain.example",
+  "email": "support@your-domain.example",
+  "developer": "Your name, as it should appear in the privacy policy",
+  "city": "Your city and country",
+  "google_client_id": "",
+  "google_client_secret": ""
+}

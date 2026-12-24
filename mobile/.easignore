@@ -1,0 +1,15 @@
+node_modules/
+dist/
+.expo/
+android/
+ios/
+*.apk
+*.aab
+*.keystore
+*.jks
+tests/
+.env*
+*.pem
+*.p12
+*.db
+*.pdf

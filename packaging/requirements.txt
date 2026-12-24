@@ -1,0 +1,5 @@
+-r ../requirements.txt
+pyinstaller>=6.10,<7
+pyobjc-framework-Cocoa>=10; sys_platform == "darwin"
+pystray>=0.19; sys_platform == "win32"
+pillow>=11; sys_platform == "win32"

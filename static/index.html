@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Job agent</title><link rel="stylesheet" href="/static/style.css"><link rel="icon" href="/static/icon.svg">
+</head>
+<body>
+<header>
+  <h1>Job agent</h1>
+  <nav aria-label="Main">
+    <button data-tab="jobs">Jobs</button>
+    <button data-tab="skills">Skills</button>
+    <button data-tab="drafts">To review <b id="n-drafts"></b></button>
+    <button data-tab="tracker">Tracker <b id="n-tracker"></b></button>
+    <button data-tab="setup">Setup</button>
+  </nav>
+</header>
+<main id="main" tabindex="-1"></main>
+<dialog id="dialog"></dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="/static/app.js"></script>
+</body>
+</html>

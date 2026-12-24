@@ -1,0 +1,13 @@
+.venv/
+data/
+.env
+build/
+dist/
+packaging/.venv/
+packaging/release.json
+__pycache__/
+.pytest_cache/
+.DS_Store
+.claude/
+install-on-phone.png
+github-profile/
